@@ -1,5 +1,5 @@
 {
-    "version": "0.1.27",
+    "version": "0.1.28",
     "description": "lem — a verified package manager for Dafny (bundles its own pinned Dafny+Z3)",
     "homepage": "https://lemmata.sh",
     "license": "Proprietary",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hath995/lemmata-releases/releases/download/v0.1.27/lem-0.1.27-win-x64.zip",
-            "hash": "d199172394b46145aa0799946b2798a6d1efa857d12d1f11ccb2fcc578dd0e08"
+            "url": "https://github.com/hath995/lemmata-releases/releases/download/v0.1.28/lem-0.1.28-win-x64.zip",
+            "hash": "a8421240b32a858a4301eb4ff4715e736506d6bec7d41cc838764cbc2b8689d4"
         }
     },
     "bin": "lem.exe",
